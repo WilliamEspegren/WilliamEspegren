@@ -1,16 +1,14 @@
-## Hi there 👋
+I'm a developer in Uppsala. I build things, some of them open source.
 
-<!--
-**WilliamEspegren/WilliamEspegren** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[williamespegren.com](https://williamespegren.com) · [X](https://x.com/WilliamEspegren) · [LinkedIn](https://www.linkedin.com/in/williamespegren/)
 
-Here are some ideas to get you started:
+<details>
+<summary>Public key</summary>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[age key](https://williamespegren.com/william-key.txt), SHA-256 fingerprint:
+
+```
+8e8cf29bc910c3b713fca3c3aa899e1841485bdd0df5db10dc0e72bd246d928f
+```
+
+</details>
