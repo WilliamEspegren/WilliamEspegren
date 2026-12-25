@@ -1,4 +1,4 @@
-I'm a developer in Uppsala. I build things, some of them open source.
+I'm a developer in Sweden. I build things, some of them open source.
 
 [williamespegren.com](https://williamespegren.com) · [X](https://x.com/WilliamEspegren) · [LinkedIn](https://www.linkedin.com/in/williamespegren/)
 
